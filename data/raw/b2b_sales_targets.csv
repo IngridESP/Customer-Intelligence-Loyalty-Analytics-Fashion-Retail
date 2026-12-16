@@ -1,0 +1,5 @@
+target_year,sales_target,orders_target,units_target,target_set_date,notes
+2021,9000000.00,600,120000,2021-11-01,Partial-year target (Q4 only; business launched mid-November).
+2022,80000000.00,5000,1500000,2022-01-05,First full operating year; aggressive growth plan.
+2023,87000000.00,5400,1650000,2023-01-08,Expected 8% YoY growth over 2022 actuals.
+2024,86000000.00,5300,1600000,2024-01-10,Conservative hold-the-line plan after soft Q4 2023.
