@@ -115,6 +115,7 @@ Combinación de CSV públicos (`data/raw/`) y datos simulados con Python (Faker)
 
 - **Stock:** el modelo no incluye inventario, por lo que no se puede analizar si las ventas por categoría dependen de la disponibilidad de producto en tienda.
 - **Campañas de CRM:** fuera del alcance actual. Como siguiente fase se plantea analizar conversión y ROI por campaña, el canal CRM más eficaz por segmento y la respuesta de los clientes VIP.
+- **Automatización de la carga diaria:** en un entorno real, las ventas, devoluciones y clientes se actualizan cada día. Como mejora se plantea un proceso automático (ETL) que cargue cada día solo los datos nuevos en MySQL (carga incremental) y una actualización programada de los dashboards de Power BI, para que dirección vea siempre los datos del día anterior.
 
 ---
 
