@@ -1,0 +1,6 @@
+pandas
+numpy
+faker
+mysql-connector-python
+matplotlib
+seaborn
