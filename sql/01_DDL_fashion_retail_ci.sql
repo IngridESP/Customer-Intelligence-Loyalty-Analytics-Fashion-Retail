@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS stores (
     city          VARCHAR(50)  NOT NULL,
     country       VARCHAR(50)  NOT NULL DEFAULT 'Spain',
     store_type    VARCHAR(20)  NOT NULL
-                  CHECK (store_type IN ('flagship','corner','outlet','online')),
+                  CHECK (store_type IN ('flagship','boutique','corner','outlet','online')),
     opening_date  DATE NOT NULL,
     size_sqm      DECIMAL(7,2) NULL          -- la tienda online no tiene m²
 );
